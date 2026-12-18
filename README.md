@@ -8,6 +8,7 @@ The starter dataset contains 30 **sample (synthetic)** temperature observations
 from December 2025. It is for learning CSV import and data exploration; it is
 not verified historical weather data for one location.
 
+
 ## Open and run in RStudio
 
 1. In RStudio, choose **File > New Project > Existing Directory** and select
