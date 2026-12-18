@@ -18,4 +18,7 @@ not verified historical weather data for one location.
 
 The script uses `getwd()` to show the project directory, `read.csv()` to load
 the dataset, `head()` to preview rows, `str()` to inspect column types, and
-`as.Date()` to convert the date strings.
+`as.Date()` to convert the date strings. It also reports the mean, median,
+maximum, minimum, and standard deviation of the non-missing temperatures, along
+with the first hottest and coldest dates. If there are no non-missing
+temperatures, the script stops with an explanatory error.
